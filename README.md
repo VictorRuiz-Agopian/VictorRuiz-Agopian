@@ -1,4 +1,4 @@
-# Olá, eu sou o Victor Hugo Ruiz Agopian 👋
+# Oi, me chamo Victor Hugo Ruiz Agopian 👋
 
 Desenvolvedor Júnior em busca da primeira oportunidade em tecnologia.
 
@@ -10,7 +10,7 @@ Desenvolvedor Júnior em busca da primeira oportunidade em tecnologia.
 
 ## Projetos
 - 🌐 Portfólio: https://portfoliovictorruiz.com.br
-- Agenda Futura Tech, Controle Financeiro, Dashboard de Dados, Landing Page AgendaFácil e Automação em Python — desenvolvimento web, dados e suporte técnico.
+- Agenda Futura Tech, Controle Financeiro, Dashboard de Dados, Landing Page AgendaFácil e Automação em Python — desenvolvimento web e front end, python, dados e suporte técnico.
 
 ## Contato
 - 📧 victortchaos1903@gmail.com

@@ -14,4 +14,4 @@ Desenvolvedor Júnior em busca da primeira oportunidade em tecnologia.
 
 ## Contato
 - 📧 victortchaos1903@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com/in/victor-ruiz-499857231/
+- 💼 LinkedIn: https://www.linkedin.com/in/victor-ruiz-agopian-499857231/

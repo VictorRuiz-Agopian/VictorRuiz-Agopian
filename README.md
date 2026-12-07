@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá, eu sou o Victor Hugo Ruiz Agopian 👋
 
-<!--
-**VictorRuiz-Agopian/VictorRuiz-Agopian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Júnior em busca da primeira oportunidade em tecnologia.
 
-Here are some ideas to get you started:
+## Sobre mim
+- 🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas — Uniasselvi (2023–2025)
+- 💻 HTML, CSS, JavaScript, Python e SQL
+- 🛠️ Suporte técnico e atendimento ao cliente (+3 anos)
+- 📍 Florianópolis/SC — remoto ou presencial
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos
+- 🌐 Portfólio: https://portfoliovictorruiz.com.br
+- Agenda Futura Tech, Controle Financeiro, Dashboard de Dados, Landing Page AgendaFácil e Automação em Python — desenvolvimento web, dados e suporte técnico.
+
+## Contato
+- 📧 victortchaos1903@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/victor-ruiz-499857231/

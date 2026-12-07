@@ -10,7 +10,7 @@ Desenvolvedor Júnior em busca da primeira oportunidade em tecnologia.
 
 ## Projetos
 - 🌐 Portfólio: https://portfoliovictorruiz.com.br
-- Agenda Futura Tech, Controle Financeiro, Dashboard de Dados, Landing Page AgendaFácil e Automação em Python — desenvolvimento web e front end, python, dados e suporte técnico.
+- Controle Financeiro, Agenda Futura Tech, Dashboard de Dados, Landing Page AgendaFácil e Automação em Python — desenvolvimento web e front end, python, dados e suporte técnico.
 
 ## Contato
 - 📧 victortchaos1903@gmail.com
